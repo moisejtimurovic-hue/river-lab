@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090e">
+  <meta name="description" content="River Lab — лаборатория карточной математики. Рассчитывайте equity в Texas Hold’em, сравнивайте решения в Blackjack и учитесь на раздачах.">
+  <link rel="icon" type="image/svg+xml" href="./assets/river.svg">
+  <link rel="preload" href="./assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <title>River Lab — математика за столом</title>
+</head>
+<body>
+  <a class="skip-to" href="#main">К содержанию</a>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-brand" viewBox="0 0 32 32">
+      <path fill="currentColor" stroke="none" d="M16 3.4c2.9 4.7 9.1 7.8 9.1 12.5 0 3.1-2.3 5.3-4.9 5.3-1.4 0-2.6-.6-3.3-1.5.2 2.2 1.1 4.7 3.8 6.1v.8h-9.4v-.8c2.7-1.4 3.6-3.9 3.8-6.1-.7.9-1.9 1.5-3.3 1.5-2.6 0-4.9-2.2-4.9-5.3 0-4.7 6.2-7.8 9.1-12.5Z"/>
+      <path d="M5.2 7.7C3.9 9.6 3.1 12.5 3.1 15c0 2.4.5 4.5 1.8 6.4m22 0c1.2-1.9 1.9-4 1.9-6.4 0-2.5-.8-5.4-2.1-7.3" opacity=".65"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h14m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7V5Z"/></symbol>
+    <symbol id="i-holdem" viewBox="0 0 24 24"><path d="M8.5 15.4 3.7 14a1.4 1.4 0 0 1-1-1.7l2-8.1a1.4 1.4 0 0 1 1.7-1l7 1.8"/><rect x="8.5" y="5.5" width="12" height="15" rx="2"/><path d="M14.5 9.3c.9 1.4 2.6 2.3 2.6 3.7a1.5 1.5 0 0 1-2.6 1c-.5.7-2.6 1-2.6-1 0-1.4 1.7-2.3 2.6-3.7Zm0 4.7v2.2m-1 0h2"/></symbol>
+    <symbol id="i-blackjack" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.9"/><path d="M12 3.5v3.6m0 9.8v3.6M3.5 12h3.6m9.8 0h3.6"/><path d="M10.5 12h3m-1.5-1.5v3"/></symbol>
+    <symbol id="i-learning" viewBox="0 0 24 24"><path d="M12 6.7C9.7 5 6.2 4.8 3 5.5v13.1c3.3-.8 6.8-.5 9 1.2 2.2-1.7 5.7-2 9-1.2V5.5c-3.2-.7-6.7-.5-9 1.2Zm0 0v13.1M6 9h2.8M6 12.5h2.8m6.4-3.5H18m-2.8 3.5H18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 6.5v5.2h5.2M4.2 11.5a7.8 7.8 0 1 1 2.1 5.8"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5m0-8.2v.4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 15l4-4 3 2 4-6"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16M8 4v6m8 4v6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></symbol>
+  </svg>
+  <header class="site-header" id="site-header"></header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="site-footer" id="site-footer"></footer>
+  <div class="sr-only" id="announcer" role="status" aria-live="polite"></div>
+  <dialog id="picker" class="card-dialog" aria-labelledby="picker-title"></dialog>
+  <noscript><p class="no-script">Для выбора карт и вычислений River Lab требуется JavaScript.</p></noscript>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

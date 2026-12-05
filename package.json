@@ -1,0 +1,20 @@
+{
+  "name": "river-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first mathematical tools for Texas Hold’em and Blackjack",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "tsc -p tsconfig.json",
+    "test": "node --test",
+    "test:browser": "node --test scripts/browser-qa.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2",
+    "typescript": "~5.9.3"
+  }
+}
